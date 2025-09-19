@@ -12,7 +12,7 @@ def main():
     # Creat object
     scraper = JobScraper(driver, base_url="https://www.emetemployment.ca/job-board/")
 
-    # Collect 10 first vacancy
+    # Collect 10 first vacancys
     scraper.scrape(max_jobs=10)
 
     # Safe results
