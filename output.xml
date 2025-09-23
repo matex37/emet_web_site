@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.10.4 on win32)" generated="2025-09-22T19:02:34.649779" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.10.4 on win32)" generated="2025-09-23T09:48:30.963124" rpa="false" schemaversion="5">
 <suite id="s1" name="Test Emet" source="C:\Users\batle\PycharmProjects\emet_automation\test\test_emet.robot">
 <test id="s1-t1" name="Open Home And Click About" line="6">
 <kw name="New Browser" owner="Browser">
-<msg time="2025-09-22T19:02:34.894101" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\batle\\PycharmProjects\\emet_automation\\browser\\traces\\temp\\2b8eaa69-68fa-4236-acca-a0c09d7c9cd1"}</msg>
-<msg time="2025-09-22T19:02:34.924199" level="INFO">Starting Browser process C:\Users\batle\PycharmProjects\emet_automation\venv\lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:52975</msg>
-<msg time="2025-09-22T19:02:36.246545" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\batle\\PycharmProjects\\emet_automation\\browser\\traces\\temp\\2b8eaa69-68fa-4236-acca-a0c09d7c9cd1"}</msg>
+<msg time="2025-09-23T09:48:32.290795" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\batle\\PycharmProjects\\emet_automation\\browser\\traces\\temp\\45075bf0-6489-4bf3-b597-55265fc29ed1"}</msg>
+<msg time="2025-09-23T09:48:32.454875" level="INFO">Starting Browser process C:\Users\batle\PycharmProjects\emet_automation\venv\lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:54766</msg>
+<msg time="2025-09-23T09:48:40.447786" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\batle\\PycharmProjects\\emet_automation\\browser\\traces\\temp\\45075bf0-6489-4bf3-b597-55265fc29ed1"}</msg>
 <arg>chromium</arg>
 <arg>headless=False</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2025-09-22T19:02:34.893094" elapsed="1.353451"/>
+<status status="PASS" start="2025-09-23T09:48:32.280934" elapsed="8.166852"/>
 </kw>
 <kw name="New Context" owner="Browser">
-<msg time="2025-09-22T19:02:36.250195" level="INFO">{
+<msg time="2025-09-23T09:48:40.451340" level="INFO">{
   "acceptDownloads": true,
   "bypassCSP": false,
   "forcedColors": "none",
@@ -24,202 +24,215 @@
   "reducedMotion": "no-preference",
   "serviceWorkers": "allow",
   "viewport": {
-    "width": 1280,
-    "height": 720
+    "height": 720,
+    "width": 1280
   }
 }</msg>
-<msg time="2025-09-22T19:02:36.275413" level="INFO">Successfully created context. </msg>
-<msg time="2025-09-22T19:02:36.275413" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'width': 1280, 'height': 720}}</msg>
+<msg time="2025-09-23T09:48:40.552582" level="INFO">Successfully created context. </msg>
+<msg time="2025-09-23T09:48:40.552582" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': {'height': 720, 'width': 1280}}</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new BrowserContext with specified options.</doc>
-<status status="PASS" start="2025-09-22T19:02:36.246545" elapsed="0.028868"/>
+<status status="PASS" start="2025-09-23T09:48:40.447786" elapsed="0.104796"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2025-09-22T19:02:40.977488" level="INFO">Successfully initialized new page object and opened url: https://www.emetemployment.ca/</msg>
+<msg time="2025-09-23T09:48:46.236515" level="INFO">Successfully initialized new page object and opened url: https://www.emetemployment.ca/</msg>
 <arg>${HOME_URL}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2025-09-22T19:02:36.275413" elapsed="4.702075"/>
+<status status="PASS" start="2025-09-23T09:48:40.552582" elapsed="5.684931"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-09-22T19:02:41.018485" level="INFO">Waited for Element with selector css=#menu-item-18288 &gt; a at state visible</msg>
+<msg time="2025-09-23T09:48:46.364222" level="INFO">Waited for Element with selector css=#menu-item-18288 &gt; a at state visible</msg>
 <arg>${ABOUT_MENU}</arg>
 <arg>visible</arg>
 <arg>30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="PASS" start="2025-09-22T19:02:40.978489" elapsed="0.039996"/>
+<status status="PASS" start="2025-09-23T09:48:46.238509" elapsed="0.126985"/>
 </kw>
 <kw name="Click" owner="Browser">
-<msg time="2025-09-22T19:02:41.019943" level="INFO">Clicks the element 'css=#menu-item-18288 &gt; a'.</msg>
+<msg time="2025-09-23T09:48:46.367916" level="INFO">Clicks the element 'css=#menu-item-18288 &gt; a'.</msg>
 <arg>${ABOUT_MENU}</arg>
 <tag>PageContent</tag>
 <tag>Setter</tag>
 <doc>Simulates mouse click on the element found by ``selector``.</doc>
-<status status="PASS" start="2025-09-22T19:02:41.018485" elapsed="1.353039"/>
+<status status="PASS" start="2025-09-23T09:48:46.365494" elapsed="1.256355"/>
 </kw>
-<kw name="Wait For Navigation" owner="Browser">
-<msg time="2025-09-22T19:02:52.520245" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="browser/screenshot/fail-screenshot-1.png" target="_blank"&gt;&lt;img src="browser/screenshot/fail-screenshot-1.png" width="800px"/&gt;&lt;/a&gt;</msg>
-<msg time="2025-09-22T19:02:52.521463" level="INFO">See also file:///C:/Users/batle/PycharmProjects/emet_automation/playwright-log.txt for additional details.</msg>
-<msg time="2025-09-22T19:02:52.521463" level="FAIL">TimeoutError: page.waitForNavigation: Timeout 10000ms exceeded.
-=========================== logs ===========================
-waiting for navigation to "load" until "load"
-============================================================</msg>
-<arg>load</arg>
-<tag>HTTP</tag>
+<kw name="Wait For Condition" owner="Browser">
+<kw name="Get Url" owner="Browser">
+<arg>contains</arg>
+<arg>about-us</arg>
+<arg>30s</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2025-09-23T09:48:47.624520" elapsed="0.010387"/>
+</kw>
+<arg>url</arg>
+<arg>contains</arg>
+<arg>${ABOUT_URL_PART}</arg>
+<arg>30s</arg>
+<tag>PageContent</tag>
 <tag>Wait</tag>
-<doc>Waits until page has navigated to given ``url``.</doc>
-<status status="FAIL" start="2025-09-22T19:02:42.371524" elapsed="10.183291">TimeoutError: page.waitForNavigation: Timeout 10000ms exceeded.
-=========================== logs ===========================
-waiting for navigation to "load" until "load"
-============================================================</status>
+<doc>Waits for a condition, defined with Browser getter keywords to become True.</doc>
+<status status="PASS" start="2025-09-23T09:48:47.621849" elapsed="0.014060"/>
 </kw>
 <kw name="Sleep" owner="BuiltIn">
+<msg time="2025-09-23T09:48:52.646556" level="INFO">Slept 5 seconds.</msg>
 <arg>5s</arg>
 <doc>Pauses the test executed for the given time.</doc>
-<status status="NOT RUN" start="2025-09-22T19:02:52.554815" elapsed="0.001000"/>
+<status status="PASS" start="2025-09-23T09:48:47.635909" elapsed="5.010647"/>
 </kw>
 <kw name="Get Url" owner="Browser">
+<msg time="2025-09-23T09:48:52.650015" level="INFO">${url} = https://www.emetemployment.ca/about-us/</msg>
 <var>${url}</var>
 <tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns the current URL.</doc>
-<status status="NOT RUN" start="2025-09-22T19:02:52.555815" elapsed="0.000000"/>
+<status status="PASS" start="2025-09-23T09:48:52.646556" elapsed="0.004594"/>
 </kw>
 <kw name="Should Contain" owner="BuiltIn">
 <arg>${url}</arg>
 <arg>${ABOUT_URL_PART}</arg>
 <doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
-<status status="NOT RUN" start="2025-09-22T19:02:52.555815" elapsed="0.000998"/>
+<status status="PASS" start="2025-09-23T09:48:52.651150" elapsed="0.001007"/>
 </kw>
 <kw name="Close Browser" owner="Browser">
+<msg time="2025-09-23T09:48:53.224064" level="INFO">Closed browser</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes the current browser.</doc>
-<status status="NOT RUN" start="2025-09-22T19:02:52.556813" elapsed="0.000000"/>
+<status status="PASS" start="2025-09-23T09:48:52.652157" elapsed="0.571907"/>
 </kw>
-<msg time="2025-09-22T19:02:52.580733" level="INFO">Switching context to context=e73983ba-5fa4-478d-8dfd-23bd93e4208e in CURRENT</msg>
-<msg time="2025-09-22T19:02:52.590425" level="INFO">Successfully changed active context: context=e73983ba-5fa4-478d-8dfd-23bd93e4208e</msg>
-<msg time="2025-09-22T19:02:52.638072" level="INFO">Successfully closed Context</msg>
-<status status="FAIL" start="2025-09-22T19:02:34.892087" elapsed="17.664726">TimeoutError: page.waitForNavigation: Timeout 10000ms exceeded.
-=========================== logs ===========================
-waiting for navigation to "load" until "load"
-============================================================</status>
+<status status="PASS" start="2025-09-23T09:48:32.279923" elapsed="20.945140"/>
 </test>
-<test id="s1-t2" name="Open Job Board Page" line="28">
+<test id="s1-t2" name="Open Job Board Page" line="30">
 <kw name="New Browser" owner="Browser">
-<msg time="2025-09-22T19:02:52.647596" level="INFO">Switching browser to browser=343bcd8e-a975-4893-97fa-a73814205f15</msg>
-<msg time="2025-09-22T19:02:52.652527" level="INFO">Successfully changed active browser: browser=343bcd8e-a975-4893-97fa-a73814205f15</msg>
-<msg time="2025-09-22T19:02:52.652527" level="INFO">Reusing existing browser with id: browser=343bcd8e-a975-4893-97fa-a73814205f15</msg>
+<msg time="2025-09-23T09:48:53.240858" level="INFO">{"browser": "chromium", "headless": false, "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\batle\\PycharmProjects\\emet_automation\\browser\\traces\\temp\\f0abd18d-8757-4b15-b172-39de125737d4"}</msg>
+<msg time="2025-09-23T09:48:53.905829" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\batle\\PycharmProjects\\emet_automation\\browser\\traces\\temp\\f0abd18d-8757-4b15-b172-39de125737d4"}</msg>
 <arg>headless=False</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2025-09-22T19:02:52.646600" elapsed="0.005927"/>
+<status status="PASS" start="2025-09-23T09:48:53.238820" elapsed="0.667009"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2025-09-22T19:02:57.159201" level="INFO">Successfully initialized new page object and opened url: https://www.emetemployment.ca/job-board/</msg>
-<msg time="2025-09-22T19:02:57.159201" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<msg time="2025-09-23T09:48:58.156283" level="INFO">Successfully initialized new page object and opened url: https://www.emetemployment.ca/job-board/</msg>
+<msg time="2025-09-23T09:48:58.156283" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
 <arg>${JOB_BOARD_URL}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2025-09-22T19:02:52.653687" elapsed="4.506510"/>
+<status status="PASS" start="2025-09-23T09:48:53.905829" elapsed="4.250454"/>
 </kw>
 <kw name="Wait For Elements State" owner="Browser">
-<msg time="2025-09-22T19:02:57.163196" level="FAIL">Variable '${JOB_BOARD_IFRAME}' not found.</msg>
+<msg time="2025-09-23T09:48:58.160731" level="FAIL">Variable '${JOB_BOARD_IFRAME}' not found.</msg>
 <arg>${JOB_BOARD_IFRAME}</arg>
 <arg>visible</arg>
 <arg>timeout=30s</arg>
 <tag>PageContent</tag>
 <tag>Wait</tag>
 <doc>Waits for the element found by ``selector`` to satisfy state option.</doc>
-<status status="FAIL" start="2025-09-22T19:02:57.160197" elapsed="0.002999">Variable '${JOB_BOARD_IFRAME}' not found.</status>
+<status status="FAIL" start="2025-09-23T09:48:58.157717" elapsed="0.003014">Variable '${JOB_BOARD_IFRAME}' not found.</status>
 </kw>
 <kw name="Browser.Get Element Attribute">
 <var>${SRC}</var>
 <arg>${JOB_BOARD_IFRAME}</arg>
 <arg>src</arg>
-<status status="NOT RUN" start="2025-09-22T19:02:57.164188" elapsed="0.000000"/>
+<status status="NOT RUN" start="2025-09-23T09:48:58.161955" elapsed="0.000000"/>
 </kw>
 <kw name="Should Contain" owner="BuiltIn">
 <arg>${SRC}</arg>
 <arg>JVSTOR04025_CURA</arg>
 <doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
-<status status="NOT RUN" start="2025-09-22T19:02:57.165181" elapsed="0.000000"/>
+<status status="NOT RUN" start="2025-09-23T09:48:58.163149" elapsed="0.000000"/>
 </kw>
 <kw name="Close Browser" owner="Browser">
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes the current browser.</doc>
-<status status="NOT RUN" start="2025-09-22T19:02:57.165181" elapsed="0.001000"/>
+<status status="NOT RUN" start="2025-09-23T09:48:58.164151" elapsed="0.000000"/>
 </kw>
-<msg time="2025-09-22T19:02:57.233300" level="INFO">Switching context to context=89202347-c045-427a-ad4e-ca9924c996df in CURRENT</msg>
-<msg time="2025-09-22T19:02:57.244327" level="INFO">Successfully changed active context: context=89202347-c045-427a-ad4e-ca9924c996df</msg>
-<msg time="2025-09-22T19:02:57.293913" level="INFO">Successfully closed Context</msg>
-<doc>Проверяем страницу вакансий</doc>
-<status status="FAIL" start="2025-09-22T19:02:52.639429" elapsed="4.526752">Variable '${JOB_BOARD_IFRAME}' not found.</status>
+<msg time="2025-09-23T09:48:58.191397" level="INFO">Switching context to context=56cc13dd-9044-4f48-a86e-1a59caadf9a8 in CURRENT</msg>
+<msg time="2025-09-23T09:48:58.205112" level="INFO">Successfully changed active context: context=56cc13dd-9044-4f48-a86e-1a59caadf9a8</msg>
+<msg time="2025-09-23T09:48:58.279677" level="INFO">Successfully closed Context</msg>
+<status status="FAIL" start="2025-09-23T09:48:53.235500" elapsed="4.928651">Variable '${JOB_BOARD_IFRAME}' not found.</status>
 </test>
-<test id="s1-t3" name="Open Contacts Page" line="43">
+<test id="s1-t3" name="Open Contacts Page" line="44">
 <kw name="New Browser" owner="Browser">
-<msg time="2025-09-22T19:02:57.300955" level="INFO">Switching browser to browser=343bcd8e-a975-4893-97fa-a73814205f15</msg>
-<msg time="2025-09-22T19:02:57.304826" level="INFO">Successfully changed active browser: browser=343bcd8e-a975-4893-97fa-a73814205f15</msg>
-<msg time="2025-09-22T19:02:57.305821" level="INFO">Reusing existing browser with id: browser=343bcd8e-a975-4893-97fa-a73814205f15</msg>
+<msg time="2025-09-23T09:48:58.288330" level="INFO">Switching browser to browser=afc1d1b5-83f2-4fb2-908f-5d878f6c9c5e</msg>
+<msg time="2025-09-23T09:48:58.293378" level="INFO">Successfully changed active browser: browser=afc1d1b5-83f2-4fb2-908f-5d878f6c9c5e</msg>
+<msg time="2025-09-23T09:48:58.293378" level="INFO">Reusing existing browser with id: browser=afc1d1b5-83f2-4fb2-908f-5d878f6c9c5e</msg>
 <arg>headless=False</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Create a new playwright Browser with specified options.</doc>
-<status status="PASS" start="2025-09-22T19:02:57.299762" elapsed="0.006059"/>
+<status status="PASS" start="2025-09-23T09:48:58.285808" elapsed="0.007570"/>
 </kw>
 <kw name="New Page" owner="Browser">
-<msg time="2025-09-22T19:03:03.801057" level="INFO">Successfully initialized new page object and opened url: https://www.emetemployment.ca/contact-us/</msg>
-<msg time="2025-09-22T19:03:03.801057" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
+<msg time="2025-09-23T09:49:01.333957" level="INFO">Successfully initialized new page object and opened url: https://www.emetemployment.ca/contact-us/</msg>
+<msg time="2025-09-23T09:49:01.333957" level="INFO">No context was open. New context was automatically opened when this page is created.</msg>
 <arg>${CONTACT_URL}</arg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Open a new Page.</doc>
-<status status="PASS" start="2025-09-22T19:02:57.305821" elapsed="6.495236"/>
+<status status="PASS" start="2025-09-23T09:48:58.293378" elapsed="3.041576"/>
 </kw>
 <kw name="Get Title" owner="Browser">
-<msg time="2025-09-22T19:03:03.812667" level="INFO">Title: 'Contact - EmetEmployment'</msg>
-<msg time="2025-09-22T19:03:03.813718" level="INFO">${TITLE} = Contact - EmetEmployment</msg>
+<msg time="2025-09-23T09:49:01.348270" level="INFO">Title: 'Contact - EmetEmployment'</msg>
+<msg time="2025-09-23T09:49:01.348270" level="INFO">${TITLE} = Contact - EmetEmployment</msg>
 <var>${TITLE}</var>
 <tag>Assertion</tag>
 <tag>Getter</tag>
 <tag>PageContent</tag>
 <doc>Returns the title of the current page.</doc>
-<status status="PASS" start="2025-09-22T19:03:03.802464" elapsed="0.011254"/>
+<status status="PASS" start="2025-09-23T09:49:01.335951" elapsed="0.012319"/>
 </kw>
 <kw name="Should Contain" owner="BuiltIn">
 <arg>${TITLE}</arg>
 <arg>Contact</arg>
 <doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
-<status status="PASS" start="2025-09-22T19:03:03.813718" elapsed="0.000000"/>
+<status status="PASS" start="2025-09-23T09:49:01.349353" elapsed="0.001067"/>
+</kw>
+<kw name="Get Url" owner="Browser">
+<msg time="2025-09-23T09:49:01.356798" level="INFO">${url} = https://www.emetemployment.ca/contact-us/</msg>
+<var>${url}</var>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2025-09-23T09:49:01.350420" elapsed="0.006378"/>
+</kw>
+<kw name="Should Contain" owner="BuiltIn">
+<arg>${url}</arg>
+<arg>${CONTACT_URL}</arg>
+<doc>Fails if ``container`` does not contain ``item`` one or more times.</doc>
+<status status="PASS" start="2025-09-23T09:49:01.356798" elapsed="0.001079"/>
 </kw>
 <kw name="Close Browser" owner="Browser">
-<msg time="2025-09-22T19:03:04.145433" level="INFO">Closed browser</msg>
+<msg time="2025-09-23T09:49:01.890575" level="INFO">Closed browser</msg>
 <tag>BrowserControl</tag>
 <tag>Setter</tag>
 <doc>Closes the current browser.</doc>
-<status status="PASS" start="2025-09-22T19:03:03.813718" elapsed="0.331715"/>
+<status status="PASS" start="2025-09-23T09:49:01.357877" elapsed="0.532698"/>
 </kw>
-<doc>Проверяем страницу контактов</doc>
-<status status="PASS" start="2025-09-22T19:02:57.295355" elapsed="6.850078"/>
+<status status="PASS" start="2025-09-23T09:48:58.281358" elapsed="3.610213"/>
 </test>
-<status status="FAIL" start="2025-09-22T19:02:34.651832" elapsed="29.498505"/>
+<status status="FAIL" start="2025-09-23T09:48:30.966029" elapsed="30.936088"/>
 </suite>
 <statistics>
 <total>
-<stat pass="1" fail="2" skip="0">All Tests</stat>
+<stat pass="2" fail="1" skip="0">All Tests</stat>
 </total>
 <tag>
 </tag>
 <suite>
-<stat name="Test Emet" id="s1" pass="1" fail="2" skip="0">Test Emet</stat>
+<stat name="Test Emet" id="s1" pass="2" fail="1" skip="0">Test Emet</stat>
 </suite>
 </statistics>
 <errors>

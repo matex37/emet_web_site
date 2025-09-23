@@ -8,17 +8,19 @@ Open Home And Click About
     New Context
     New Page    ${HOME_URL}
 
-    # Ждём пока элемент появится
+    # Wait for "About"
     Wait For Elements State    ${ABOUT_MENU}    visible    30s
 
-    # Кликаем
+    # Click on about button
     Click    ${ABOUT_MENU}
 
-    # Ждём пока загрузится новая страница
-    Wait For Navigation    load
+    # Wait for URL change and contains "about-us"
+    Wait For Condition    url    contains    ${ABOUT_URL_PART}    30s
+
+    # Sleep for 5 sec
     Sleep    5s
 
-    # Проверяем, что открылась нужная страница
+    # Check URL
     ${url}=    Get Url
     Should Contain    ${url}    ${ABOUT_URL_PART}
 
@@ -26,14 +28,13 @@ Open Home And Click About
 
 *** Test Cases ***
 Open Job Board Page
-    [Documentation]    Проверяем страницу вакансий
     New Browser    headless=False
     New Page       ${JOB_BOARD_URL}
 
-    # Ждём iframe
+    # Wait for iframe
     Wait For Elements State    ${JOB_BOARD_IFRAME}    visible    timeout=30s
 
-    # Получаем src iframe
+    # Get src iframe
     ${SRC}=    Browser.Get Element Attribute    ${JOB_BOARD_IFRAME}    src
     Should Contain    ${SRC}    JVSTOR04025_CURA
 
@@ -41,9 +42,11 @@ Open Job Board Page
 
 *** Test Cases ***
 Open Contacts Page
-    [Documentation]    Проверяем страницу контактов
     New Browser    headless=False
     New Page       ${CONTACT_URL}
     ${TITLE}=      Get Title
     Should Contain    ${TITLE}    Contact
+    # Check if open page expected to the test
+    ${url}=    Get Url
+    Should Contain    ${url}    ${CONTACT_URL}
     Close Browser
